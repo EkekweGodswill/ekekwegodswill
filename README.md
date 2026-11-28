@@ -54,26 +54,22 @@ Monitor business performance, investigate anomalies, identify root causes, and s
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
 ### [🏆 My Portfolio ](https://your-username.github.io/)
 
-- [Airline Revenue & Route Profitability](https://github.com/EkekweGodswill/Route-Profitability-Decision-Intelligence): I built a validated Power BI route-profitability analysis for a 2024, 7,974-
-flight airline dataset. Reconciled $2.371 billion in revenue, $1.796 billion in cost, and $575.481 million in reported profit,
-with exact route, date, aircraft, and cost-component controls. The project demonstrates governed KPI design, starschema
-modelling, data-quality controls, dashboard implementation, accessibility, and transparent interpretation
-boundaries.
 
-- [Retail Sales Report Analysis](https://github.com/EkekweGodswill/retail-sales-decision-report): I conducted an in-depth analysis of retail sales performance, customer purchasing
-behaviour, product returns, inventory levels, and promotional activities using Power BI. I performed data-quality
-assessments, developed and managed a structured semantic data model, and designed DAX measures to track key
-business performance indicators (KPIs). I also developed interactive dashboards to identify sales trends, evaluate
-operational efficiency, monitor inventory performance, and generate actionable business insights to support strategic
-decision-making.
+- 📈 [Airline Revenue & Route Profitability](https://github.com/EkekweGodswill/Route-Profitability-Decision-Intelligence): The project demonstrates governed KPI design, starschema
+modelling, data-quality controls, dashboard implementation, accessibility, and transparent interpretation boundaries.
 
-- [Media Campaign Performance & Financial Analytics]: I analysed the marketing and financial performance data to
-evaluate advertising effectiveness, compare digital media platform performance, assess campaign outcomes, and identify
-trends in revenue, expenditure, and profitability. I conducted performance analysis to uncover key business insights,
-measure marketing ROI, and support data-driven decision-making among business stakeholders.
+- 💸 [Retail Sales Report Analysis](https://github.com/EkekweGodswill/retail-sales-decision-report): I conducted an in-depth analysis of retail sales performance, customer purchasing
+behaviour, product returns, inventory levels, and promotional activities using Power BI.
 
-- [NHS Accident & Emergency Performance Analysis]: I analysed 9,985 healthcare records using Excel and Power
-BI, covering over 103 million A&E attendances and 25 million emergency admissions across seven NHS England regions.
+- 💵 [Media Campaign Performance & Financial Analytics]: I analysed the marketing and financial performance data to evaluate advertising effectiveness, compare digital media platform performance,
+assess campaign outcomes, and identify trends in revenue, expenditure, and profitability.
+  
+- 📊 [NHS Accident & Emergency Performance Analysis]: I analysed 9,985 healthcare records using Excel and Power BI, covering over 103 million A&E attendances and 25 million emergency admissions across
+  seven NHS England regions.
+  
+
+
+
 I identified trends in healthcare demand, waiting times, admission delays, and provider performance, developing
 interactive dashboards to generate actionable insights and support data-driven operational decisions.
 EDUCATION
