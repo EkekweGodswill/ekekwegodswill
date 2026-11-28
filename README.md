@@ -61,7 +61,7 @@ modelling, data-quality controls, dashboard implementation, accessibility, and t
 - 💸 [Retail Sales Report Analysis](https://github.com/EkekweGodswill/retail-sales-decision-report): I conducted an in-depth analysis of retail sales performance, customer purchasing
 behaviour, product returns, inventory levels, and promotional activities using Power BI.
 
-- 💵 [Media Campaign Performance & Financial Analytics]: I analysed the marketing and financial performance data to evaluate advertising effectiveness, compare digital media platform performance,
+- 💵 [Media Campaign Performance & Financial Analytics]: I analysed the marketing and financial performance data to evaluate advertising effectiveness and compare digital media platform performance,
 assess campaign outcomes, and identify trends in revenue, expenditure, and profitability.
   
 - 📊 [NHS Accident & Emergency Performance Analysis]: I analysed 9,985 healthcare records using Excel and Power BI, covering over 103 million A&E attendances and 25 million emergency admissions across
