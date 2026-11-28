@@ -68,12 +68,6 @@ assess campaign outcomes, and identify trends in revenue, expenditure, and profi
   seven NHS England regions.
   
 
-
-
-I identified trends in healthcare demand, waiting times, admission delays, and provider performance, developing
-interactive dashboards to generate actionable insights and support data-driven operational decisions.
-EDUCATION
-      
 ---
 
 # 🧠 My Analytics Approach
